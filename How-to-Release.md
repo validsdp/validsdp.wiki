@@ -1,7 +1,7 @@
 Brief summary of the steps:
 
 * Check that the CI passes with the specified versions of Coq and MathComp
-* Decide what will be the version of the new release, say `0.9.0`, the current version being `0.9.0-git`
+* Decide what will be the version of the new release, say `0.9.0`, the current version being `0.9.0-git` (given that `0.9.0-git < 0.9.0 < 0.9.1-git < 0.9.1`, etc.)
 * **Push a commit in `master` that updates the `AC_INIT` macro to `0.9.0`** [here](https://github.com/validsdp/validsdp/blob/master/libvalidsdp/configure.ac#L5) and [here](https://github.com/validsdp/validsdp/blob/master/configure.ac#L5)
 * Push an annotated tag: `git tag -a v0.9.0 -m "Version 0.9.0"` then `git push origin v0.9.0`
 * Create a [GitHub release](https://github.com/validsdp/validsdp/releases) for this tag (put the compatible versions of Coq and MathComp in the description)
