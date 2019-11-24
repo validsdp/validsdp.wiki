@@ -6,7 +6,7 @@ Brief summary of the steps:
 * Push an annotated tag: `git tag -a v0.9.0 -m "Version 0.9.0"` then `git push origin v0.9.0`
 * Create a [GitHub release](https://github.com/validsdp/validsdp/releases) for this tag (put the compatible versions of Coq and MathComp in the description)
 * Build the `.tar.gz`'s that correspond to the tag `v0.9.0`  
-  * `cd libvalidsdp && make dist` → `creates libvalidsdp-0.9.0.tar.gz`
+  * `cd libvalidsdp && make dist` → creates `libvalidsdp-0.9.0.tar.gz`
   * `cd .. && make dist` → creates `validsdp-0.9.0.tar.gz`
 * Compute the corresponding `sha256` sums
 * Open a PR in [coq-released](https://github.com/coq/opam-coq-archive/tree/master/released) for `coq-libvalidsdp` and `libvalidsdp`, after removing `cd libvalidsdp && ./autogen.sh &&` from the `opam` files to be submitted.
