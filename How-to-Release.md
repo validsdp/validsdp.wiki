@@ -10,7 +10,7 @@ Brief summary of the steps:
   * `cd .. && make dist` → creates `validsdp-0.9.0.tar.gz`
 * Compute the corresponding `sha256` sums
 * Open a PR in [coq-released](https://github.com/coq/opam-coq-archive/tree/master/released) for `coq-libvalidsdp` and `libvalidsdp`, after:
-  * removing `cd libvalidsdp && ./autogen.sh &&` from the `opam` files to be submitted.
+  * removing `cd libvalidsdp && ./autogen.sh &&` and `-C libvalidsdp` from the `opam` files to be submitted.
   * removing the `dev` fields in the Opam files
   * replacing `= "dev"` by `= "0.9.0"` for `coq-libvalidsdp` in the `coq-validsdp` Opam file
 * **Push a commit in `master` that updates the `AC_INIT` macro to `0.9.1-git`** [here](https://github.com/validsdp/validsdp/blob/master/libvalidsdp/configure.ac#L5) and [here](https://github.com/validsdp/validsdp/blob/master/configure.ac#L5)
